@@ -1,0 +1,9 @@
+rem === Prépare le disque de stockage "Master" (ATTENTION : efface le disque 1) ===
+rem Vérifiez le numéro de disque avec "list disk" avant d'utiliser ce script.
+select disk 1
+convert gpt
+create partition primary
+format fs=ntfs quick label=Master
+assign letter=M
+list vol
+exit

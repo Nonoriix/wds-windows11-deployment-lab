@@ -1,0 +1,7 @@
+# Fichiers d'images volumineux : ne pas les versionner
+*.wim
+*.rwm
+*.iso
+*.vmdk
+Thumbs.db
+.DS_Store
